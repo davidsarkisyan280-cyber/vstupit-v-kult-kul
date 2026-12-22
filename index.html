@@ -1,111 +1,265 @@
 <!DOCTYPE html>
-  <html lang="ru">
-  <head>
-  <meta charset="utf-8">
-  <title>как вступить в культ куль</title>
-  <style>
-      
-:root {
-    --primary: #0066ff;
-    --secondary: #009dff;
-    --accent: #00c8ff;
-    --background: #eaf4ff;
-    --surface: #ffffff;
-    --text: #12345a;
-}
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-body {
-    margin: 0;
-    font-family: Arial, sans-serif;
-    background: var(--background);
-    color: var(--text);
-}
+    <meta name="theme-color" content="#0066ff">
+    <meta name="description" content="Как вступить в культ куль — пошаговая инструкция">
 
-/* Кнопки */
-button {
-    background: linear-gradient(135deg, #0066ff, #00aaff);
-    color: white;
-    border: none;
-    border-radius: 12px;
-    padding: 12px 24px;
-    font-size: 16px;
-    cursor: pointer;
-    transition: 0.3s;
-}
+    <title>Как вступить в культ куль?</title>
 
-button:hover {
-    background: linear-gradient(135deg, #004ecc, #0088dd);
-    transform: translateY(-2px);
-}
+    <style>
+        :root {
+            --primary: #0066ff;
+            --secondary: #009dff;
+            --accent: #00c8ff;
+            --background: #eaf4ff;
+            --surface: #ffffff;
+            --text: #12345a;
+        }
 
-/* Карточки */
-.card {
-    background: var(--surface);
-    border: 1px solid #cce3ff;
-    border-radius: 16px;
-    padding: 20px;
-    box-shadow: 0 4px 15px rgba(0, 102, 255, 0.10);
-}
+        * {
+            box-sizing: border-box;
+        }
 
-/* Заголовки */
-h1, h2, h3 {
-    color: #005bea;
-}
+        html {
+            scroll-behavior: smooth;
+        }
 
-/* Поля ввода */
-input, textarea {
-    background: white;
-    border: 1px solid #80baff;
-    border-radius: 10px;
-    padding: 12px;
-    outline: none;
-}
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: var(--background);
+            color: var(--text);
+            line-height: 1.6;
+        }
 
-input:focus, textarea:focus {
-    border-color: #0066ff;
-    box-shadow: 0 0 0 3px rgba(0, 102, 255, 0.15);
-}
+        header {
+            background: linear-gradient(135deg, #005bea, #00aaff);
+            color: white;
+            padding: 35px 20px;
+            text-align: center;
+        }
 
-/* Ссылки */
-a {
-    color: #0066ff;
-    text-decoration: none;
-}
+        header h1 {
+            color: white;
+            font-size: clamp(25px, 6vw, 36px);
+            margin: 0;
+        }
 
-a:hover {
-    color: #00aaff;
-}
+        header p {
+            margin: 10px 0 0;
+            opacity: 0.9;
+        }
 
-/* Панель */
-header {
-    background: linear-gradient(90deg, #005bea, #00aaff);
-    color: white;
-    padding: 20px;
-}
-   </style>
+        main {
+            width: 100%;
+            max-width: 750px;
+            padding: 18px;
+            margin: 0 auto;
+        }
+
+        .card {
+            background: var(--surface);
+            border: 1px solid #cce3ff;
+            border-radius: 18px;
+            padding: 20px;
+            margin-bottom: 18px;
+            box-shadow: 0 4px 15px rgba(0, 102, 255, 0.10);
+        }
+
+        h2, h3, h4, h5 {
+            color: #005bea;
+            line-height: 1.35;
+        }
+
+        h2 {
+            font-size: 22px;
+            margin-top: 0;
+        }
+
+        h3 {
+            font-size: 19px;
+        }
+
+        .step {
+            display: inline-block;
+            background: #e2f0ff;
+            color: #0066ff;
+            font-weight: bold;
+            padding: 6px 12px;
+            border-radius: 20px;
+            margin-bottom: 10px;
+        }
+
+        .step-image {
+            display: block;
+            width: 100%;
+            max-width: 450px;
+            height: auto;
+            margin: 15px auto 0;
+            border-radius: 14px;
+            border: 1px solid #d4e7ff;
+        }
+
+        .final {
+            background: linear-gradient(135deg, #0066ff, #00aaff);
+            color: white;
+            text-align: center;
+            padding: 25px 20px;
+            border-radius: 18px;
+            margin-bottom: 20px;
+        }
+
+        .final h2 {
+            color: white;
+            font-size: 26px;
+        }
+
+        .final p {
+            margin-bottom: 0;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #6483a5;
+            font-size: 13px;
+        }
+
+        a {
+            color: var(--primary);
+            text-decoration: none;
+        }
+
+        button {
+            background: linear-gradient(135deg, #0066ff, #00aaff);
+            color: white;
+            border: none;
+            border-radius: 12px;
+            padding: 13px 24px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        @media (max-width: 480px) {
+            header {
+                padding: 28px 16px;
+            }
+
+            main {
+                padding: 12px;
+            }
+
+            .card {
+                padding: 16px;
+                border-radius: 15px;
+            }
+
+            h2 {
+                font-size: 20px;
+            }
+
+            h3 {
+                font-size: 18px;
+            }
+
+            .step-image {
+                border-radius: 12px;
+            }
+        }
+
+        @media (min-width: 768px) {
+            main {
+                padding: 25px;
+            }
+
+            .card {
+                padding: 25px;
+            }
+        }
+    </style>
 </head>
-     <body>
-     <h1>Как вступить в культ куль?</h1>
-     <h2>Ставим эту аватарку:</h2>
-     <img src="d836918daa8aa4f379715ac6e5ffadcf.jpg"></img>
-     <h4>Дальше заходим в TikTok и нажимаем на карандаш:</h4>
-     <img src="Screenshot_2026-12-22-15-48-33-12_50ef9f5a0f3fc24b6f0ffc8843167fe4.jpg"></img>
-     <h3>Нажимаем на Имя:</h3>
-     <img src="Screenshot_2026-12-22-15-51-05-71_50ef9f5a0f3fc24b6f0ffc8843167fe4.jpg"></img>
-     <h5>вводим: культ куль</h5>
-     <img src="Screenshot_2026-12-22-15-54-16-84_50ef9f5a0f3fc24b6f0ffc8843167fe4.jpg"></img>
-     <h3>нажимаем Сохранить</h3>
-     <img src="Screenshot_2026-12-22-15-55-30-18_50ef9f5a0f3fc24b6f0ffc8843167fe4.jpg"></img>
-     <h2>появится такое предупреждение:</h2>
-     <img src="Screenshot_2026-12-22-15-57-37-35_50ef9f5a0f3fc24b6f0ffc8843167fe4.jpg"></img>
-     <h1>нажимаем Подтвердить</h1>
-     <h3>Нажимаем изменить фото</h3>
-     <h3>потом загрузить фото</h3>
-     <h2>и выбираешь аватарку куль</h2>
-     <h1>жди актива!</h1>
-     <h2>
-       А юзернейм после знака собаки
-       можно поставить любой.
-     </h2>
-     </body>
-     </html>
+
+<body>
+
+<header>
+    <h1>Как вступить в культ куль?</h1>
+    <p>Пошаговая инструкция</p>
+</header>
+
+<main>
+
+    <section class="card">
+        <span class="step">Шаг 1</span>
+        <h2>Ставим эту аватарку:</h2>
+        <img class="step-image"
+             src="d836918daa8aa4f379715ac6e5ffadcf.jpg"
+             alt="Аватарка культ куль">
+    </section>
+
+    <section class="card">
+        <span class="step">Шаг 2</span>
+        <h3>Заходим в TikTok и нажимаем на карандаш:</h3>
+        <img class="step-image"
+             src="Screenshot_2026-12-22-15-48-33-12_50ef9f5a0f3fc24b6f0ffc8843167fe4.jpg"
+             alt="Кнопка редактирования профиля">
+    </section>
+
+    <section class="card">
+        <span class="step">Шаг 3</span>
+        <h3>Нажимаем на «Имя»:</h3>
+        <img class="step-image"
+             src="Screenshot_2026-12-22-15-51-05-71_50ef9f5a0f3fc24b6f0ffc8843167fe4.jpg"
+             alt="Изменение имени">
+    </section>
+
+    <section class="card">
+        <span class="step">Шаг 4</span>
+        <h3>Вводим: культ куль</h3>
+        <img class="step-image"
+             src="Screenshot_2026-12-22-15-54-16-84_50ef9f5a0f3fc24b6f0ffc8843167fe4.jpg"
+             alt="Ввод имени">
+    </section>
+
+    <section class="card">
+        <span class="step">Шаг 5</span>
+        <h3>Нажимаем «Сохранить»</h3>
+        <img class="step-image"
+             src="Screenshot_2026-12-22-15-55-30-18_50ef9f5a0f3fc24b6f0ffc8843167fe4.jpg"
+             alt="Сохранение имени">
+    </section>
+
+    <section class="card">
+        <span class="step">Шаг 6</span>
+        <h2>Появится такое предупреждение:</h2>
+        <img class="step-image"
+             src="Screenshot_2026-12-22-15-57-37-35_50ef9f5a0f3fc24b6f0ffc8843167fe4.jpg"
+             alt="Предупреждение TikTok">
+        <h3>Нажимаем «Подтвердить»</h3>
+    </section>
+
+    <section class="card">
+        <span class="step">Шаг 7</span>
+        <h3>Нажимаем «Изменить фото»</h3>
+        <h3>Потом «Загрузить фото»</h3>
+        <h2>И выбираем аватарку куль!</h2>
+    </section>
+
+    <section class="final">
+        <h2>Жди актива! 🔵</h2>
+        <p>
+            А юзернейм после знака собаки
+            можно поставить любой.
+        </p>
+    </section>
+
+</main>
+
+<footer>
+    Культ куль · Инструкция
+</footer>
+
+</body>
+</html>
